@@ -20,4 +20,4 @@ Leum will randomly pick a file starting with ```hero``` as a background image. F
 Create the show's json file in this directory with the same name E.g ```the-grand-tour.json```.
 [Example file](https://raw.githubusercontent.com/Those45Ninjas/leum-lite/master/shows/the-grand-tour/the-grand-tour.json).
 
-And modify it to suit your show. [Click here]() for an explanation on this json file.
+And modify it to suit your show. [Click here](https://github.com/Those45Ninjas/leum-lite/wiki/Adding-Shows) for the structure of this file.
