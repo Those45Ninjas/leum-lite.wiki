@@ -1,4 +1,4 @@
-#Adding Shows.
+# Adding Shows.
 ### Step 1
 Acquire the show/season/episode(s). In this example we will use [The Grand Tour](https://www.youtube.com/watch?v=kLtpcxtk4HI).
 
